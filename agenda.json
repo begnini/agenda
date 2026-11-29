@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:39:55-03:00",
+  "updated": "2026-11-29T15:59:35-03:00",
   "items": [
     {
       "id": "cinema-jogos-vorazes-amanhecer-na-colheita",
@@ -23,7 +23,7 @@
       "venueId": "iguatemi",
       "venue": "Iguatemi · JK Iguatemi · Cidade Jardim",
       "title": "Enfeitiçadas: Bem-Vindos a Hexe",
-      "start": "2026-11-28",
+      "start": "2026-11-29",
       "end": null,
       "published": null,
       "onSale": false,
@@ -53,9 +53,9 @@
       "id": "cinema-eu-sou-o-rocky",
       "category": "cinema",
       "venueId": "iguatemi",
-      "venue": "Iguatemi · Cidade Jardim",
+      "venue": "Iguatemi · JK Iguatemi · Cidade Jardim",
       "title": "Eu Sou O Rocky",
-      "start": null,
+      "start": "2026-11-19",
       "end": null,
       "published": null,
       "onSale": false,
@@ -82,28 +82,12 @@
       "weight": 4
     },
     {
-      "id": "jk-iguatemi-o-intruso",
-      "category": "cinema",
-      "venueId": "jk-iguatemi",
-      "venue": "Cinépolis JK Iguatemi",
-      "title": "O Intruso",
-      "start": "2026-11-28",
-      "end": null,
-      "published": null,
-      "onSale": false,
-      "price": "",
-      "summary": "Comédia · Drama · Fantasia",
-      "image": "https://all.web.img.acsta.net/img/96/24/96244337b019a2600f6a5f275d7ac351.jpg",
-      "url": "https://www.cinepolis.com.br/filmes/1000037197-o-intruso",
-      "weight": 4
-    },
-    {
       "id": "jk-iguatemi-pecadora",
       "category": "cinema",
       "venueId": "jk-iguatemi",
       "venue": "Cinépolis JK Iguatemi",
       "title": "Pecadora",
-      "start": "2026-11-28",
+      "start": "2026-11-29",
       "end": null,
       "published": null,
       "onSale": false,
@@ -119,7 +103,7 @@
       "venueId": "jk-iguatemi",
       "venue": "Cinépolis JK Iguatemi",
       "title": "Tudo pode ser visto",
-      "start": "2026-11-28",
+      "start": "2026-11-29",
       "end": null,
       "published": null,
       "onSale": false,
@@ -562,6 +546,23 @@
       "weight": 4
     },
     {
+      "id": "veja-cultura-horoscopo-de-hoje-29-11-domingo-com-lua-em-leao-",
+      "category": "culture",
+      "venueId": "veja-cultura",
+      "venue": "Veja SP",
+      "title": "Horóscopo de hoje (29/11): domingo com Lua em Leão pede prazer sem culpa",
+      "start": "2026-11-29",
+      "end": null,
+      "published": "2026-11-29",
+      "onSale": false,
+      "price": "",
+      "summary": "A fase minguante ajuda a encerrar o mês e começar a semana com a cabeça descansada",
+      "image": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/Horoscopo-de-hoje-29-11-domingo-com-Lua-em-Leao-pede-prazer-sem-culpa.jpg?quality=70&w=1024",
+      "url": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-29-11-lua-leao-prazer-sem-culpa/",
+      "weight": 4,
+      "kind": "event"
+    },
+    {
       "id": "veja-cultura-peca-inspirada-em-obra-de-ailton-krenak-tem-sess",
       "category": "culture",
       "venueId": "veja-cultura",
@@ -798,23 +799,6 @@
       "url": "https://vejasp.abril.com.br/cultura-lazer/mural-sp-tomie-ohtake/",
       "weight": 4,
       "kind": "story"
-    },
-    {
-      "id": "veja-cultura-dia-nacional-do-samba-tem-maratona-de-rodas-e-sh",
-      "category": "culture",
-      "venueId": "veja-cultura",
-      "venue": "Veja SP",
-      "title": "Dia Nacional do Samba tem maratona de rodas e shows gratuitos em SP",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "published": "2026-11-26",
-      "onSale": true,
-      "price": "",
-      "summary": "Programação promovida pela prefeitura acontece de 29 de novembro a 6 de dezembro e ocupa centros culturais e casas de cultura de todas as regiões da capital",
-      "image": "https://vejasp.abril.com.br/wp-content/uploads/2026/11/unnamed-13-1.jpg?quality=70&w=800",
-      "url": "https://vejasp.abril.com.br/cultura-lazer/dia-nacional-do-samba-tem-maratona-de-rodas-e-shows-gratuitos-em-sp/",
-      "weight": 4,
-      "kind": "event"
     }
   ]
 }
